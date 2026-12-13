@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ACS Colloids 2027 | 101st ACS Colloid & Surface Science Symposium, Boulder</title>
-<meta name="description" content="The 101st ACS Colloid and Surface Science Symposium, June 13–16, 2027, University of Colorado Boulder.">
+<meta name="description" content="The 101st ACS Colloid and Surface Science Symposium, June 13–16, 2027, University of Colorado Boulder. Abstract submission is open through March 8, 2027.">
 <link rel="canonical" href="https://colloids2027.org/">
 <!-- Social sharing preview (Open Graph + Twitter Card) -->
 <meta property="og:type" content="website">
@@ -20,7 +20,7 @@
 <meta name="twitter:title" content="ACS Colloids 2027 · June 13–16 · CU Boulder">
 <meta name="twitter:description" content="Join us in Boulder for four days of colloid and surface science at the foot of the Flatirons: the 101st ACS Colloids Symposium, June 13–16, 2027, at CU Boulder.">
 <meta name="twitter:image" content="https://colloids2027.org/assets/share-card.jpg">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=6">
 <!--
   ROTATING HERO PHOTOS: drop additional Boulder images into /assets named
   hero2.jpg, hero3.jpg, hero4.jpg (any landscape JPGs). Missing files are skipped automatically.
@@ -29,6 +29,7 @@
   image4->Dan Schwartz, image5->Mark Borden, image6->Xiaoyun Ding.
 
   VENUE / BOULDER PHOTOS are from Wikimedia Commons (licenses credited under each photo).
+  DARLEY NORTH, VILLAGE CENTER and C4C photos are from CU Boulder Housing & Dining web pages.
 -->
 </head>
 <body>
@@ -41,14 +42,13 @@
     <nav class="nav" onclick="document.body.classList.remove('nav-open')">
       <a href="#plenaries">Plenaries</a>
       <a href="#sessions">Sessions</a>
-      <a href="#registration">Registration</a>
       <a href="#abstracts">Abstracts</a>
-      <a href="#awards">Awards</a>
-      <a href="#lodging">Lodging</a>
+      <a href="#registration">Registration</a>
       <a href="#venue">Venue</a>
+      <a href="#lodging">Lodging</a>
+      <a href="#getting-around">Getting Around</a>
       <a href="#organizers">Organizers</a>
       <a href="#sponsors">Sponsors</a>
-      <a href="#boulder">Boulder</a>
     </nav>
   </div>
 </header>
@@ -71,8 +71,9 @@
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>June 13–16, 2027</li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.4"/></svg>University of Colorado Boulder</li>
     </ul>
+    <p class="hero-open"><span class="live-dot" aria-hidden="true"></span>Abstracts open until <strong>March 8, 2027</strong></p>
     <div class="hero-ctas">
-      <a class="btn btn-dark" href="#plenaries">Plenary speakers</a>
+      <a class="btn btn-gold" href="https://app.oxfordabstracts.com/stages/83625/submitter" target="_blank" rel="noopener">Submit an abstract</a>
       <a class="btn btn-outline" href="#sessions">Technical sessions</a>
     </div>
   </div>
@@ -96,53 +97,292 @@
   </div>
 </section>
 
-<!-- ============ TECHNICAL SESSIONS ============ -->
+<!-- ============ TECHNICAL SESSIONS ============
+  Each theme card opens a pop-up with the full session description.
+  TO ADD SPEAKERS, fill in the data attributes on each <li class="topic">:
+    data-keynote="Name|Affiliation|assets/photo.jpg|https://link"   (photo and link optional)
+    data-invited="Name|Affiliation|https://link;;Name|Affiliation|https://link"
+  Leave them empty and the pop-up shows "To be announced".
+-->
 <section id="sessions" class="section alt">
   <div class="container split">
     <div class="split-head">
       <h2>Technical Sessions</h2>
-      <p class="muted">Parallel sessions run Monday through Wednesday morning, organized around eight themes. Session organizers are listed under each theme.</p>
+      <p class="muted">Parallel sessions run Monday through Wednesday morning, organized around eight themes. Select a theme for its full description, keynote, and invited speakers.</p>
+      <p class="ai-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l1.9 5.6 5.6 1.9-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.9z"/><path d="M19 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg><em>AI-assisted research is welcome across all topics.</em></p>
+      <div class="abs-callout">
+        <p class="abs-status"><span class="live-dot" aria-hidden="true"></span>Abstracts are open</p>
+        <p class="abs-deadline">Submit by <strong>March 8, 2027</strong></p>
+        <a class="btn btn-gold btn-sm" href="https://app.oxfordabstracts.com/stages/83625/submitter" target="_blank" rel="noopener">Submit an abstract</a>
+      </div>
     </div>
     <ol class="topic-grid">
-      <li class="topic"><h3>Active, Responsive, and Dissipative Colloids and Interfaces</h3>
-        <ul><li>Lauren Zarzar <span>Penn State</span></li><li>Kyle Bishop <span>Columbia</span></li><li>Laura Alvarez <span>Bordeaux</span></li></ul></li>
-      <li class="topic"><h3>Bioscience/Bioengineering in Colloid and Interface Science</h3>
-        <ul><li>Yuliang Xie <span>Iowa</span></li><li>Andrew Goodwin <span>CU Boulder</span></li><li>Shashank Sirsi <span>UT Dallas</span></li></ul></li>
-      <li class="topic"><h3>Self-Assembly, Directed Assembly, and Manipulation</h3>
-        <ul><li>Bhuvnesh Bharti <span>LSU</span></li><li>Qian Chen <span>UIUC</span></li></ul></li>
-      <li class="topic"><h3>Emulsions, Bubbles, Foams, and Complex Media</h3>
-        <ul><li>Tim Segers <span>Twente</span></li><li>Daeyeon Lee <span>Penn</span></li></ul></li>
-      <li class="topic"><h3>Rheology, Tribology, and Adhesion</h3>
-        <ul><li>Kelly Schultz <span>Purdue</span></li><li>Michelle Calabrese <span>UMN</span></li></ul></li>
-      <li class="topic"><h3>Colloids and Interfaces in Energy, Environment, and Sustainability</h3>
-        <ul><li>Matt Gebbie <span>UW Madison</span></li><li>Yifu Ding <span>CU Boulder</span></li></ul></li>
-      <li class="topic"><h3>Synthesis and Fabrication of Colloids and Nanomaterials</h3>
-        <ul><li>Ilona Kretzschmar <span>CCNY</span></li><li>Yuanwei Li <span>UIUC</span></li></ul></li>
-      <li class="topic"><h3>Fundamentals of Colloids and Interfaces</h3>
-        <ul><li>Mike Bevan <span>JHU</span></li><li>Maria Santore <span>UMass</span></li></ul></li>
+
+      <li class="topic" data-keynote="" data-invited="">
+        <h3><button type="button" class="topic-open">Active, Responsive, and Dissipative Colloids and Interfaces</button></h3>
+        <ul><li>Lauren Zarzar <span>Penn State</span></li><li>Kyle Bishop <span>Columbia</span></li><li>Laura Alvarez <span>Bordeaux</span></li></ul>
+        <span class="topic-more" aria-hidden="true">Session details</span>
+        <template class="topic-desc"><p>Colloidal and interfacial systems driven away from equilibrium exhibit a rich variety of dynamic behaviors, including directed motion, collective organization, adaptive responses, and energy-dissipating processes. This session will explore the fundamental physical principles and emerging applications of active and responsive colloidal and interfacial materials. Topics include self-propelled particles and active matter; collective dynamics and emergent behavior; stimuli-responsive and adaptive colloids and interfaces; externally driven assembly and reconfiguration; and nonequilibrium transport, dynamics, and dissipation. Contributions combining experimental, theoretical, and computational approaches are encouraged, with particular emphasis on the interplay between microscopic driving mechanisms, interparticle interactions, and collective behavior.</p></template>
+      </li>
+
+      <li class="topic" data-keynote="" data-invited="">
+        <h3><button type="button" class="topic-open">Bioscience/Bioengineering in Colloid and Interface Science</button></h3>
+        <ul><li>Yuliang Xie <span>Iowa</span></li><li>Andrew Goodwin <span>CU Boulder</span></li><li>Shashank Sirsi <span>UT Dallas</span></li></ul>
+        <span class="topic-more" aria-hidden="true">Session details</span>
+        <template class="topic-desc"><p>Colloid and interface science provides essential concepts and tools for both understanding and engineering biological systems. This session will explore how colloids interact with biomolecules, cells, and tissues, from fundamental principles (e.g., biomolecular adhesion, cellular interactions) to emerging biomedical applications (e.g., imaging, drug and gene delivery, lab-on-a-chip). We encourage contributions from varying research methodologies and stages of development, from theory and computational modeling to experimental and biological validation.</p></template>
+      </li>
+
+      <li class="topic" data-keynote="" data-invited="">
+        <h3><button type="button" class="topic-open">Self-Assembly, Directed Assembly, and Manipulation</button></h3>
+        <ul><li>Bhuvnesh Bharti <span>LSU</span></li><li>Qian Chen <span>UIUC</span></li></ul>
+        <span class="topic-more" aria-hidden="true">Session details</span>
+        <template class="topic-desc"><p>This session highlights advances in the spontaneous organization, directed assembly, and controlled manipulation of colloidal, nanoparticle, molecular, and soft-matter systems. Representative topics include molecular and supramolecular self-assembly, surfactant and amphiphile organization, colloidal ordering and crystallization, field- and template-directed assembly, ligand-mediated nano- and microparticle assembly, nucleation/growth processes, and the manipulation and positioning of individual particles and molecules using optical, acoustic, magnetic, electric, and other external forces. Experimental, theoretical, and computational contributions addressing fundamental mechanisms, emerging experimental imaging and scattering methods, and applications are encouraged.</p></template>
+      </li>
+
+      <li class="topic" data-keynote="" data-invited="">
+        <h3><button type="button" class="topic-open">Emulsions, Bubbles, Foams, and Complex Media</button></h3>
+        <ul><li>Tim Segers <span>Twente</span></li><li>Daeyeon Lee <span>Penn</span></li></ul>
+        <span class="topic-more" aria-hidden="true">Session details</span>
+        <template class="topic-desc"><p>This session will bring together researchers studying emulsions, bubbles, foams, aqueous two-phase systems, biomolecular condensates and other complex multiphase systems. Topics include phase separation, thermodynamics, formation, stability, structure and dynamics of multiphase systems; out-of-equilibrium phenomena; acoustic interactions; surfactants and particles at fluid interfaces; interfacial and bulk rheology; coalescence, drainage and ripening; and transport and flow in complex media. We welcome experimental, theoretical and computational studies spanning fundamental colloid and interface science and applications in energy, food and medicine.</p></template>
+      </li>
+
+      <li class="topic" data-keynote="" data-invited="">
+        <h3><button type="button" class="topic-open">Rheology, Tribology, and Adhesion</button></h3>
+        <ul><li>Kelly Schultz <span>Purdue</span></li><li>Michelle Calabrese <span>UMN</span></li></ul>
+        <span class="topic-more" aria-hidden="true">Session details</span>
+        <template class="topic-desc"><p>This session highlights research on the flow, deformation, friction, and adhesion of colloidal and interfacial systems. Representative topics include rheology of colloidal suspensions, gels, glasses, emulsions, and foams; interfacial rheology; yielding, jamming, and nonlinear viscoelasticity; friction and lubrication, including boundary and hydration lubrication; and contact mechanics, adhesion, and fracture at soft interfaces. The session welcomes experimental, theoretical, and computational studies that link microstructure and interfacial properties to mechanical response, including topics extending beyond these examples.</p></template>
+      </li>
+
+      <li class="topic" data-keynote="" data-invited="">
+        <h3><button type="button" class="topic-open">Colloids and Interfaces in Energy, Environment, and Sustainability</button></h3>
+        <ul><li>Matt Gebbie <span>UW Madison</span></li><li>Yifu Ding <span>CU Boulder</span></li></ul>
+        <span class="topic-more" aria-hidden="true">Session details</span>
+        <template class="topic-desc"><p>This session highlights advances in colloid and interface science addressing challenges in energy, environmental protection/remediation, and sustainability. Topics include colloidal and interfacial phenomena in energy conversion and storage, catalysis and electrochemical interfaces, membrane separations, adsorption and fouling, water treatment and environmental remediation, environmental colloid transport, carbon capture, and sustainable materials, recycling, and resource recovery. Experimental, theoretical, and computational contributions spanning fundamental understanding and emerging technologies are encouraged.</p></template>
+      </li>
+
+      <li class="topic" data-keynote="" data-invited="">
+        <h3><button type="button" class="topic-open">Synthesis and Fabrication of Colloids and Nanomaterials</button></h3>
+        <ul><li>Ilona Kretzschmar <span>CCNY</span></li><li>Yuanwei Li <span>UIUC</span></li></ul>
+        <span class="topic-more" aria-hidden="true">Session details</span>
+        <template class="topic-desc"><p>The ability to control the size, shape, composition, and surface chemistry of colloidal particles and nanomaterials underpins advances across science and technology. This session will explore new strategies for synthesizing and fabricating colloidal building blocks, the mechanisms that govern their formation, and their organization into functional materials. Topics include nucleation and growth mechanisms; anisotropic, patchy, Janus, and multicomponent particles; core-shell and hybrid organic-inorganic architectures; polymer, lipid, and biomolecular colloids; surface functionalization and ligand chemistry; microfluidic, flow, and scalable synthesis; and templated and lithographic fabrication. Contributions combining experimental, theoretical, computational, and data-driven approaches are encouraged, including in situ characterization and machine-learning-guided synthesis, with particular emphasis on connecting synthetic control to emergent properties and applications in catalysis, energy, photonics, sensing, and medicine.</p></template>
+      </li>
+
+      <li class="topic" data-keynote="" data-invited="">
+        <h3><button type="button" class="topic-open">Fundamentals of Colloids and Interfaces</button></h3>
+        <ul><li>Mike Bevan <span>JHU</span></li><li>Maria Santore <span>UMass</span></li></ul>
+        <span class="topic-more" aria-hidden="true">Session details</span>
+        <template class="topic-desc"><p>This session highlights research on the foundational principles and enduring phenomena of colloid and interface science. Representative topics include wetting and capillarity, surface and colloidal forces, adsorption and interfacial thermodynamics, electrokinetics, colloidal stability and aggregation, and interfacial transport and dynamics. The session welcomes experimental, theoretical, and computational studies that advance fundamental understanding of colloidal and interfacial systems, including topics extending beyond these examples.</p></template>
+      </li>
+
     </ol>
   </div>
 </section>
 
-<!-- ============ REGISTRATION / ABSTRACTS / AWARDS ============ -->
-<section class="section">
+<!-- Session details pop-up (filled in by script from the cards above) -->
+<dialog id="session-dialog" class="sd" aria-labelledby="sd-title">
+  <div class="sd-inner">
+    <button type="button" class="sd-close" aria-label="Close">&times;</button>
+    <p class="sd-kicker">Session <span class="sd-num"></span> of 8</p>
+    <h2 id="sd-title" class="sd-title"></h2>
+    <div class="sd-desc"></div>
+    <div class="sd-speakers">
+      <div class="sd-keynote"></div>
+      <div class="sd-side">
+        <p class="sd-label">Invited speakers</p>
+        <div class="sd-invited"></div>
+        <p class="sd-label">Session organizers</p>
+        <ul class="sd-orgs"></ul>
+      </div>
+    </div>
+    <div class="sd-foot">
+      <button type="button" class="sd-nav sd-prev">‹ Previous</button>
+      <a class="btn btn-gold btn-sm" href="https://app.oxfordabstracts.com/stages/83625/submitter" target="_blank" rel="noopener">Submit to this session</a>
+      <button type="button" class="sd-nav sd-next">Next ›</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- ============ ABSTRACTS ============ -->
+<section id="abstracts" class="abstracts-band">
+  <div class="container abs-grid">
+    <div class="abs-main">
+      <p class="abs-kicker"><span class="live-dot" aria-hidden="true"></span>Call for abstracts · Now open</p>
+      <h2>Share your work in Boulder</h2>
+      <p class="abs-lede">We invite oral and poster abstracts in all eight technical sessions. <em>AI-assisted research is welcome across all topics.</em></p>
+      <div class="abs-ctas">
+        <a class="btn btn-gold" href="https://app.oxfordabstracts.com/stages/83625/submitter" target="_blank" rel="noopener">Submit an abstract</a>
+        <a class="btn btn-ghost" href="#sessions">Browse the sessions</a>
+      </div>
+      <p class="abs-fine">Submissions are handled through Oxford Abstracts. Student poster and presentation awards will be announced here.</p>
+    </div>
+    <div class="abs-dates">
+      <div class="date-tile date-key"><span class="dt-label">Abstract deadline</span><span class="dt-day">March 8, 2027</span><span class="dt-year">Monday</span></div>
+      <div class="date-tile"><span class="dt-label">Early-bird registration ends</span><span class="dt-day">March 30, 2027</span><span class="dt-year">Tuesday</span></div>
+      <div class="date-tile"><span class="dt-label">Symposium</span><span class="dt-day">June 13–16, 2027</span><span class="dt-year">CU Boulder</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REGISTRATION ============ -->
+<section id="registration" class="section">
   <div class="container">
-    <div class="soon-grid">
-      <div class="soon" id="registration"><h2>Registration</h2><p class="pill">Coming soon</p>
-        <p class="muted">Registration fees, deadlines, and the registration link will be posted here.</p></div>
-      <div class="soon" id="abstracts"><h2>Abstract Submission</h2><p class="pill">Coming soon</p>
-        <p class="muted">The call for abstracts (oral and poster) and the submission portal will open here.</p></div>
-      <div class="soon" id="awards"><h2>Awards</h2><p class="pill">Coming soon</p>
-        <p class="muted">Award lectures and student poster and presentation awards will be announced here.</p></div>
+    <h2>Registration</h2>
+    <p class="muted center">Register by <strong>March 30, 2027</strong> for early-bird rates. The registration link will open here soon.</p>
+
+    <div class="fee-grid">
+      <div class="fee">
+        <p class="fee-who">Students</p>
+        <p class="fee-early"><span class="fee-tag">Early bird</span><span class="fee-amt">$325</span></p>
+        <p class="fee-late">$425 after March 30</p>
+      </div>
+      <div class="fee">
+        <p class="fee-who">Faculty &amp; postdocs</p>
+        <p class="fee-early"><span class="fee-tag">Early bird</span><span class="fee-amt">$575</span></p>
+        <p class="fee-late">$675 after March 30</p>
+      </div>
+      <div class="fee-includes">
+        <p class="fee-who">Registration includes</p>
+        <ul class="checks">
+          <li>All technical sessions</li>
+          <li>The poster session</li>
+          <li>The industry exhibition</li>
+          <li>Food at the welcome receptions, plus two drink tickets per reception</li>
+          <li>Coffee and snacks twice each day</li>
+        </ul>
+      </div>
+    </div>
+    <p class="center reg-cta"><span class="btn btn-disabled" aria-disabled="true">Registration opens soon</span></p>
+
+    <div class="extras-grid">
+      <article class="extra">
+        <figure><img src="assets/c4c-dining.jpg" alt="Dining room of the Center for Community (C4C) at CU Boulder" loading="lazy">
+          <figcaption>Photo: University of Colorado Boulder</figcaption></figure>
+        <div class="extra-body">
+          <p class="venue-kind">Lunch · on your own</p>
+          <h3>Affordable lunch at the award-winning C4C</h3>
+          <p>Lunch is not included in registration. An easy, affordable option is the award-winning Center for Community (C4C) dining center, about a <strong>10-minute walk</strong> from the Engineering Center, with global cuisine from many stations, a salad bar, and desserts. Darley North guests already have lunch at C4C on Monday and Tuesday as part of their package. Many other cafés and restaurants are close by on campus and on University Hill.</p>
+          <a class="venue-map" href="https://www.colorado.edu/dining/dining-locations-and-hours" target="_blank" rel="noopener">Campus dining locations and hours</a>
+        </div>
+      </article>
+      <article class="extra extra-banquet">
+        <figure><img src="assets/folsom-view.jpg" alt="Sunset over the Flatirons, seen from the east side of Folsom Field" loading="lazy">
+          <figcaption>The view west from Folsom Field. Photo: CU Athletics</figcaption></figure>
+        <div class="extra-body">
+          <p class="venue-kind">Conference banquet · Tuesday, June 15</p>
+          <h3>Dinner above Folsom Field <span class="price-chip">$50</span></h3>
+          <p>Join us at the <a href="https://cubuffs.com/sports/2014/5/28/byron-white-east-club" target="_blank" rel="noopener">BOK Financial Byron R. White Stadium Club</a> for dinner and drinks, with sweeping views west across the stadium to the Flatirons. Tickets are $50 and can be added when you register. The club is about a <strong>12-minute walk</strong> from the Engineering Center.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VENUE ============ -->
+<section id="venue" class="section alt">
+  <div class="container">
+    <h2>Venue</h2>
+    <p class="muted center">Everything is on the CU Boulder campus, a short walk apart.</p>
+    <div class="venue-grid">
+      <article class="venue">
+        <figure><img src="assets/venue-engineering-center.jpg" alt="West side of the Engineering Center at CU Boulder" loading="lazy">
+          <figcaption>Photo: Kvng, <a href="https://commons.wikimedia.org/wiki/File:Engineering_Center,_West_side.JPG" target="_blank" rel="noopener">CC BY-SA 3.0</a></figcaption></figure>
+        <div class="venue-body">
+          <p class="venue-kind">Technical sessions · Monday to Wednesday</p>
+          <h3>Engineering Center, CU Boulder</h3>
+          <p class="venue-addr">1111 Engineering Drive<br>Boulder, CO 80309</p>
+          <a class="venue-map" href="https://www.google.com/maps/search/?api=1&amp;query=Engineering+Center+1111+Engineering+Drive+Boulder+CO+80309" target="_blank" rel="noopener">Open in Maps</a>
+        </div>
+      </article>
+      <article class="venue">
+        <figure><img src="assets/venue-touchdown-club.jpg" alt="Guests at tables in the Touchdown Club at Folsom Field" loading="lazy">
+          <figcaption>Photo: CU Athletics</figcaption></figure>
+        <div class="venue-body">
+          <p class="venue-kind">Poster session · Monday evening, June 14</p>
+          <h3><a href="https://cubuffs.com/sports/2014/5/28/touchdown-club" target="_blank" rel="noopener">Touchdown Club, Folsom Field</a></h3>
+          <p class="venue-addr">North end zone of Folsom Field<br>2150 Stadium Drive, Boulder, CO 80309</p>
+          <p class="venue-walk">About a <strong>10-minute walk</strong> from the Engineering Center</p>
+          <a class="venue-map" href="https://www.google.com/maps/search/?api=1&amp;query=Folsom+Field+2150+Stadium+Drive+Boulder+CO+80309" target="_blank" rel="noopener">Open in Maps</a>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
 <!-- ============ LODGING ============ -->
-<section id="lodging" class="section alt">
+<section id="lodging" class="section">
   <div class="container">
     <h2>Lodging</h2>
-    <p class="muted center">Discounted room blocks are held for attendees at the hotels below, each about a mile from campus. Please book by each hotel's cutoff date.</p>
+    <p class="muted center">Stay on campus at Darley North Hall, our best-value option with meals included, or at one of three nearby hotels.</p>
+
+    <!-- ---- Darley North Hall (featured) ---- -->
+    <article class="dorm">
+      <figure class="dorm-hero">
+        <img src="assets/darley-north.jpg" alt="Darley North Hall at Williams Village, with the Flatirons behind it">
+        <figcaption>Photo: University of Colorado Boulder</figcaption>
+        <div class="dorm-hero-text">
+          <p class="dorm-badge">On-campus housing · Best value</p>
+          <h3>Darley North Hall</h3>
+          <p>Williams Village, CU Boulder · 500 30th Street</p>
+        </div>
+      </figure>
+
+      <div class="dorm-body">
+        <div class="dorm-main">
+          <p class="dorm-lede">One of the tallest buildings in Boulder, with views of the Flatirons that are hard to beat. The package covers <strong>three nights, six meals at the award-winning C4C dining center, linens, and tax</strong> for well under half the nightly hotel rate, and a <strong>conference shuttle</strong> runs between the hall and the sessions.</p>
+
+          <div class="dorm-prices">
+            <div class="dprice">
+              <p class="dp-type">Double room <span>shared · community bath</span></p>
+              <p class="dp-amt">$103.33 <span>/ night</span></p>
+              <p class="dp-note">per person · $309.99 for the 3-night package</p>
+            </div>
+            <div class="dprice">
+              <p class="dp-type">Single room <span>private · community bath</span></p>
+              <p class="dp-amt">$155.51 <span>/ night</span></p>
+              <p class="dp-note">per person · $466.53 for the 3-night package</p>
+            </div>
+          </div>
+          <p class="dorm-dates">Check in <strong>Sunday, June 13</strong> · Check out <strong>Wednesday, June 16, 2027</strong></p>
+
+          <div class="meals">
+            <p class="sd-label">Six meals included, served at C4C</p>
+            <p class="meals-list">Dinner on Sunday, June 13 · Breakfast Monday to Wednesday, June 14–16 · Lunch Monday and Tuesday, June 14–15</p>
+            <ol class="meal-days">
+              <li><span class="md-day">Sun 13</span><span class="md-meal">Dinner</span></li>
+              <li><span class="md-day">Mon 14</span><span class="md-meal">Breakfast</span><span class="md-meal">Lunch</span></li>
+              <li><span class="md-day">Tue 15</span><span class="md-meal">Breakfast</span><span class="md-meal">Lunch</span></li>
+              <li><span class="md-day">Wed 16</span><span class="md-meal">Breakfast</span></li>
+            </ol>
+          </div>
+
+          <div class="dorm-cta">
+            <span class="btn btn-disabled" aria-disabled="true">Booking link coming soon</span>
+            <a class="venue-map" href="https://www.colorado.edu/living/housing/undergraduate-housing/explore-housing/darley-north-hall" target="_blank" rel="noopener">About Darley North Hall</a>
+          </div>
+        </div>
+
+        <aside class="dorm-side">
+          <ul class="checks">
+            <li><strong>Free conference shuttle</strong> to and from the Engineering Center</li>
+            <li>About a <strong>25–30 minute walk</strong> (1.3 mi) to sessions along campus paths</li>
+            <li>Package meals at the <strong>C4C dining center</strong>, a 10-minute walk from the sessions</li>
+            <li>Air conditioning, Wi-Fi, and free laundry</li>
+            <li>Staffed front desk</li>
+            <li>Close to green space and running and bike trails</li>
+          </ul>
+          <figure class="dorm-thumb"><img src="assets/c4c-dining.jpg" alt="Dining room of the Center for Community (C4C), where package meals are served" loading="lazy">
+            <figcaption>C4C dining, where package meals are served · Photo: CU Boulder</figcaption></figure>
+          <div class="extend">
+            <p><strong>Stay longer and explore Boulder.</strong> We recommend it! The reservation can be extended by a couple of days before or after the package dates; see the registration link.</p>
+          </div>
+        </aside>
+      </div>
+      <p class="dorm-fine">Prices are per person, per bed, with tax included. No refunds or credit are given for missed nights or meals during the package dates. Package meals cannot be moved to extra nights and must be used within the package dates.</p>
+    </article>
+
+    <!-- ---- Hotel room blocks ---- -->
+    <h3 class="sub-head">Hotel room blocks</h3>
+    <p class="muted center">Discounted rooms are held at three hotels, each about a mile from the conference. Please book by each hotel's cutoff date.</p>
     <div class="hotel-grid">
 
       <div class="hotel">
@@ -176,38 +416,110 @@
   </div>
 </section>
 
-<!-- ============ VENUE ============ -->
-<section id="venue" class="section">
+<!-- ============ GETTING AROUND ============ -->
+<section id="getting-around" class="section alt">
   <div class="container">
-    <h2>Venue</h2>
-    <p class="muted center">Everything is on the CU Boulder campus, a short walk apart.</p>
-    <div class="venue-grid">
-      <article class="venue">
-        <figure><img src="assets/venue-engineering-center.jpg" alt="West side of the Engineering Center at CU Boulder" loading="lazy">
-          <figcaption>Photo: Kvng, <a href="https://commons.wikimedia.org/wiki/File:Engineering_Center,_West_side.JPG" target="_blank" rel="noopener">CC BY-SA 3.0</a></figcaption></figure>
-        <div class="venue-body">
-          <p class="venue-kind">Technical sessions</p>
-          <h3>Engineering Center, CU Boulder</h3>
-          <p class="venue-addr">1111 Engineering Drive<br>Boulder, CO 80309</p>
-          <a class="venue-map" href="https://www.google.com/maps/search/?api=1&amp;query=Engineering+Center+1111+Engineering+Drive+Boulder+CO+80309" target="_blank" rel="noopener">Open in Maps</a>
+    <h2>Getting Here &amp; Around</h2>
+    <p class="muted center">Boulder sits at the foot of the Rockies, about 45 minutes from Denver International Airport (DEN).</p>
+
+    <!-- From the airport -->
+    <div class="arrive">
+      <figure class="arrive-photo"><img src="assets/travel-dia.jpg" alt="The tented roof of Denver International Airport at dusk" loading="lazy">
+        <figcaption>Photo: Peterquinn925, <a href="https://commons.wikimedia.org/wiki/File:Denver_International_Airport_Main_Terminal_at_dusk.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
+      <div class="arrive-body">
+        <p class="venue-kind">From Denver International Airport</p>
+        <h3>DEN to Boulder</h3>
+        <div class="ride">
+          <p class="ride-head"><span class="ride-name">RTD SkyRide bus (AB1)</span><span class="ride-cost">$10</span></p>
+          <p>The best value. Board at the airport's Transit Center, <strong>Gate 8</strong> (ground level at the south end of the main terminal, below the Westin hotel). Buses run frequently, take about 75 minutes, and stop along Broadway in Boulder before ending at Downtown Boulder Station. <a href="https://schedule-pdfs.rtd-denver.com/api/file/current/AB1/Westbound/1" target="_blank" rel="noopener">AB1 schedule</a> · <a href="https://www.rtd-denver.com/fares-passes/fares" target="_blank" rel="noopener">fares</a></p>
         </div>
-      </article>
-      <article class="venue">
-        <figure><img src="assets/venue-stadium-club.jpg" alt="Folsom Field with the Champions Center and the east-side club level" loading="lazy">
-          <figcaption>Photo: Thelastcanadian, <a href="https://commons.wikimedia.org/wiki/File:Folsom_Field_Champions_Center.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>
-        <div class="venue-body">
-          <p class="venue-kind">Banquet · Tuesday, June 15</p>
-          <h3>BOK Financial Byron R. White Stadium Club</h3>
-          <p class="venue-addr">Folsom Field, Champions Center<br>2150 Stadium Drive, Boulder, CO 80309</p>
-          <a class="venue-map" href="https://www.google.com/maps/search/?api=1&amp;query=Byron+R.+White+Stadium+Club+2150+Stadium+Drive+Boulder+CO+80309" target="_blank" rel="noopener">Open in Maps</a>
+        <div class="ride">
+          <p class="ride-head"><span class="ride-name">Uber or Lyft</span><span class="ride-cost">≈ $70–100</span></p>
+          <p>Door to door in about 45–60 minutes, depending on traffic. Prices vary with time of day and demand.</p>
         </div>
-      </article>
+        <div class="ride">
+          <p class="ride-head"><span class="ride-name">Rental car</span><span class="ride-cost">≈ 45 min</span></p>
+          <p>Handy for day trips to the mountains. The drive is via E-470 and US-36; visitor parking is available on campus.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- On campus -->
+    <h3 class="sub-head">On campus</h3>
+    <div class="walks">
+      <div class="walk"><span class="walk-time">Shuttle<small>or 25–30 min walk</small></span><span class="walk-route">Darley North Hall <i>→</i> Engineering Center</span></div>
+      <div class="walk"><span class="walk-time">20 min<small>walk</small></span><span class="walk-route">Hotel room blocks <i>→</i> Engineering Center</span></div>
+      <div class="walk"><span class="walk-time">10 min<small>walk</small></span><span class="walk-route">Engineering Center <i>→</i> C4C dining (lunch)</span></div>
+      <div class="walk"><span class="walk-time">10 min<small>walk</small></span><span class="walk-route">Engineering Center <i>→</i> Touchdown Club (posters)</span></div>
+      <div class="walk"><span class="walk-time">12 min<small>walk</small></span><span class="walk-route">Engineering Center <i>→</i> Byron R. White Club (banquet)</span></div>
+    </div>
+
+    <!-- Explore -->
+    <h3 class="sub-head">Explore Boulder</h3>
+    <figure class="boulder-photo">
+      <img src="assets/boulder-flatirons.jpg" alt="The Flatirons above Boulder at sunrise, dusted with snow" loading="lazy">
+      <figcaption>The Flatirons at sunrise. Photo: Tyler Cipriani, <a href="https://commons.wikimedia.org/wiki/File:Flatirons_Sunrise.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption>
+    </figure>
+    <p class="explore-lede">June is a beautiful time in the Front Range: long days, wildflowers, and snow still on the high peaks. <strong>We recommend staying a couple of extra days.</strong> Trailheads start minutes from campus, and some of Colorado's best mountain scenery is within an hour's drive.</p>
+
+    <div class="explore-grid">
+      <a class="spot" href="https://bouldercolorado.gov/locations/chautauqua-park" target="_blank" rel="noopener">
+        <figure><img src="assets/ex-chautauqua.jpg" alt="The historic Chautauqua Dining Hall below the Flatirons" loading="lazy"><figcaption>Dave Dugdale, CC BY-SA 2.0</figcaption></figure>
+        <div class="spot-body"><p class="spot-tag">In town · 5 min drive</p><h4>Chautauqua Park</h4><p>A historic meadow at the base of the Flatirons, with easy trails and dinner on the Dining Hall porch.</p></div></a>
+      <a class="spot" href="https://bouldercolorado.gov/trail/chautauqua" target="_blank" rel="noopener">
+        <figure><img src="assets/ex-flatirons.jpg" alt="The First and Second Flatirons seen from Chautauqua" loading="lazy"><figcaption>joiseyshowaa, CC BY-SA 2.0</figcaption></figure>
+        <div class="spot-body"><p class="spot-tag">Hike · from Chautauqua</p><h4>The Flatirons</h4><p>Boulder's signature sandstone slabs. Trails climb from the meadow to their bases, and climbers head for the summits.</p></div></a>
+      <a class="spot" href="https://bouldercolorado.gov/trail/royal-arch" target="_blank" rel="noopener">
+        <figure><img src="assets/ex-royal-arch.jpg" alt="Royal Arch, a natural sandstone arch above Boulder" loading="lazy"><figcaption>Christian Collins, CC BY-SA 2.0</figcaption></figure>
+        <div class="spot-body"><p class="spot-tag">Hike · 3.4 mi round trip</p><h4>Royal Arch</h4><p>A steep, classic trail from Chautauqua to a natural stone arch framing the plains.</p></div></a>
+      <a class="spot" href="https://bouldercolorado.gov/locations/boulder-creek-path" target="_blank" rel="noopener">
+        <figure><img src="assets/ex-creek.jpg" alt="Boulder Creek under green trees" loading="lazy"><figcaption>Los Paseos, CC BY-SA 2.0</figcaption></figure>
+        <div class="spot-body"><p class="spot-tag">Walk or bike · next to campus</p><h4>Boulder Creek Path</h4><p>A shady path that runs along the creek through town and up into Boulder Canyon.</p></div></a>
+      <a class="spot" href="https://www.boulderdowntown.com/" target="_blank" rel="noopener">
+        <figure><img src="assets/ex-pearl.jpg" alt="Street performers on Pearl Street in front of the Boulder County Courthouse" loading="lazy"><figcaption>Jsdratm, CC0</figcaption></figure>
+        <div class="spot-body"><p class="spot-tag">Downtown · 25 min walk</p><h4>Pearl Street Mall</h4><p>Four pedestrian blocks of restaurants, shops, patios, and street performers.</p></div></a>
+      <a class="spot" href="https://bouldercolorado.gov/trail/flagstaff" target="_blank" rel="noopener">
+        <figure><img src="assets/ex-flagstaff.jpg" alt="View over Boulder and the plains from the foothills" loading="lazy"><figcaption>SOTMUS, CC BY-SA 4.0</figcaption></figure>
+        <div class="spot-body"><p class="spot-tag">Scenic drive · 15 min</p><h4>Flagstaff Mountain</h4><p>A winding road and trails to lookouts over the whole city; a favorite at sunset.</p></div></a>
+      <a class="spot" href="https://bouldercolorado.gov/trail/boulder-falls" target="_blank" rel="noopener">
+        <figure><img src="assets/ex-boulder-falls.jpg" alt="Water rushing over granite at Boulder Falls" loading="lazy"><figcaption>SOTMUS, CC BY-SA 4.0</figcaption></figure>
+        <div class="spot-body"><p class="spot-tag">Boulder Canyon · 20 min drive</p><h4>Boulder Falls</h4><p>A short walk to a 70-foot waterfall, at its fullest with June snowmelt.</p></div></a>
+      <a class="spot" href="https://cpw.state.co.us/state-parks/eldorado-canyon-state-park" target="_blank" rel="noopener">
+        <figure><img src="assets/ex-eldorado.jpg" alt="Climbers on the golden walls of Eldorado Canyon" loading="lazy"><figcaption>Eagletusk, CC BY-SA 4.0</figcaption></figure>
+        <div class="spot-body"><p class="spot-tag">State park · 20 min drive</p><h4>Eldorado Canyon</h4><p>Towering golden cliffs, world-famous rock climbing, and riverside trails.</p></div></a>
+      <a class="spot" href="https://scied.ucar.edu/visit" target="_blank" rel="noopener">
+        <figure><img src="assets/ex-ncar.jpg" alt="The NCAR Mesa Laboratory designed by I. M. Pei" loading="lazy"><figcaption>Thomson M, CC BY 3.0</figcaption></figure>
+        <div class="spot-body"><p class="spot-tag">Science · 10 min drive</p><h4>NCAR Mesa Lab</h4><p>I. M. Pei's landmark lab on a mesa above town, with free exhibits and trails.</p></div></a>
+      <a class="spot" href="https://www.nps.gov/romo/index.htm" target="_blank" rel="noopener">
+        <figure><img src="assets/ex-rmnp.jpg" alt="Bear Lake in Rocky Mountain National Park" loading="lazy"><figcaption>G. Lamar, CC BY 2.0</figcaption></figure>
+        <div class="spot-body"><p class="spot-tag">National park · 1 hr drive</p><h4>Rocky Mountain National Park</h4><p>Alpine lakes, elk, and Trail Ridge Road. Book a <span class="u">timed-entry permit</span> ahead.</p></div></a>
+      <a class="spot" href="https://www.fs.usda.gov/r02/arp/recreation/brainard-lake-recreation-area" target="_blank" rel="noopener">
+        <figure><img src="assets/ex-brainard.jpg" alt="Brainard Lake with the Indian Peaks behind" loading="lazy"><figcaption>Wildoo78, CC BY-SA 4.0</figcaption></figure>
+        <div class="spot-body"><p class="spot-tag">Indian Peaks · 1 hr drive</p><h4>Brainard Lake</h4><p>A high mountain lake beneath the Continental Divide; parking needs a reservation.</p></div></a>
+      <a class="spot" href="https://www.redrocksonline.com/" target="_blank" rel="noopener">
+        <figure><img src="assets/ex-redrocks.jpg" alt="Red Rocks Amphitheatre between giant red sandstone monoliths" loading="lazy"><figcaption>Sarbjit Bahga, CC BY-SA 4.0</figcaption></figure>
+        <div class="spot-body"><p class="spot-tag">Music venue · 45 min drive</p><h4>Red Rocks Amphitheatre</h4><p>A concert stage set between 300-foot red sandstone rocks. Check the summer lineup.</p></div></a>
+    </div>
+
+    <div class="more-ideas">
+      <p class="sd-label">More ideas</p>
+      <ul>
+        <li><a href="https://bouldercolorado.gov/trail/mount-sanitas" target="_blank" rel="noopener">Mount Sanitas hike</a></li>
+        <li><a href="https://boulderteahouse.com/" target="_blank" rel="noopener">Boulder Dushanbe Teahouse</a></li>
+        <li><a href="https://bcfm.org/" target="_blank" rel="noopener">Boulder County Farmers Market</a></li>
+        <li><a href="https://www.celestialseasonings.com/visit-us" target="_blank" rel="noopener">Celestial Seasonings tea tour</a></li>
+        <li><a href="https://www.colorado.edu/fiske/" target="_blank" rel="noopener">Fiske Planetarium</a></li>
+        <li><a href="https://www.colorado.edu/cumuseum/" target="_blank" rel="noopener">CU Museum of Natural History</a></li>
+        <li><a href="https://bouldercolorado.gov/osmp" target="_blank" rel="noopener">All Boulder open-space trails</a></li>
+        <li><a href="https://www.bouldercoloradousa.com/things-to-do/" target="_blank" rel="noopener">Visit Boulder guide</a></li>
+      </ul>
+      <p class="altitude"><strong>Altitude tip:</strong> Boulder sits at 5,430 ft (1,655 m). Drink plenty of water, wear sunscreen, and take it easy on your first hike.</p>
     </div>
   </div>
 </section>
 
 <!-- ============ ORGANIZERS ============ -->
-<section id="organizers" class="section alt">
+<section id="organizers" class="section">
   <div class="container">
     <h2>Conference Organizers</h2>
     <p class="muted center">University of Colorado Boulder</p>
@@ -227,7 +539,7 @@
 </section>
 
 <!-- ============ SPONSORS ============ -->
-<section id="sponsors" class="section">
+<section id="sponsors" class="section alt">
   <div class="container">
     <h2>Sponsors</h2>
     <p class="muted center">With thanks to our hosts at the University of Colorado Boulder.</p>
@@ -240,27 +552,6 @@
         <span class="sponsor-org">CU Boulder</span><strong>Paul M. Rady Department of Mechanical Engineering</strong></a>
       <a class="sponsor" href="https://www.colorado.edu/chbe" target="_blank" rel="noopener">
         <span class="sponsor-org">CU Boulder</span><strong>Department of Chemical and Biological Engineering</strong></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ AROUND BOULDER ============ -->
-<section id="boulder" class="section alt">
-  <div class="container">
-    <h2>Around Boulder</h2>
-    <figure class="boulder-photo">
-      <img src="assets/boulder-flatirons.jpg" alt="The Flatirons above Boulder at sunrise, dusted with snow" loading="lazy">
-      <figcaption>The Flatirons at sunrise. Photo: Tyler Cipriani, <a href="https://commons.wikimedia.org/wiki/File:Flatirons_Sunrise.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption>
-    </figure>
-    <div class="why-grid">
-      <div class="why"><h3>On campus</h3>
-        <p>Technical sessions and convenient, affordable on-campus housing at CU Boulder, a top-tier public research university.</p></div>
-      <div class="why"><h3>Mountain setting</h3>
-        <p>The Flatirons and Rocky Mountain trailheads rise just minutes from campus, with Chautauqua Park nearby.</p></div>
-      <div class="why"><h3>Downtown Boulder</h3>
-        <p>Pearl Street's restaurants, cafés, and walkable pedestrian mall are a short trip from the university.</p></div>
-      <div class="why"><h3>Getting here</h3>
-        <p>Denver International (DEN) lies about 45 minutes away, with direct flights from across the U.S. and abroad.</p></div>
     </div>
   </div>
 </section>
@@ -281,6 +572,72 @@
     <p>Hosted by the University of Colorado Boulder. © 2027 ACS Colloids 2027.</p>
   </div>
 </footer>
+
+<!-- ============ SESSION DETAILS POP-UP ============ -->
+<script>
+(function(){
+  var dlg = document.getElementById('session-dialog');
+  var topics = Array.prototype.slice.call(document.querySelectorAll('.topic'));
+  if(!dlg || typeof dlg.showModal !== 'function' || !topics.length) return;
+  var cur = 0;
+  var PERSON_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4"/><path d="M4 21c0-4.4 3.6-7.5 8-7.5s8 3.1 8 7.5"/></svg>';
+
+  function setHash(h){ try{ if(history.replaceState) history.replaceState(null, '', h); }catch(e){} }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function parse(str){ var p = (str||'').split('|'); return { name:(p[0]||'').trim(), aff:(p[1]||'').trim(), x:(p[2]||'').trim(), y:(p[3]||'').trim() }; }
+
+  function keynoteHTML(str){
+    var k = parse(str), photo = k.x && !/^https?:/.test(k.x) ? k.x : '', link = /^https?:/.test(k.x) ? k.x : k.y;
+    var pic = photo ? '<img src="'+esc(photo)+'" alt="'+esc(k.name)+'">' : '<span class="sd-ph">'+PERSON_SVG+'</span>';
+    var name = k.name ? (link ? '<a href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(k.name)+'</a>' : esc(k.name)) : 'To be announced';
+    return '<div class="sd-photo'+(k.name?'':' tba')+'">'+pic+'</div><p class="sd-label">Keynote speaker</p>'+
+           '<p class="sd-kname">'+name+'</p>'+(k.aff ? '<p class="sd-aff">'+esc(k.aff)+'</p>' : '');
+  }
+  function invitedHTML(str){
+    var list = (str||'').split(';;').map(parse).filter(function(p){ return p.name; });
+    while(list.length < 2) list.push({name:''});
+    return list.map(function(p){
+      var name = p.name ? (p.x ? '<a href="'+esc(p.x)+'" target="_blank" rel="noopener">'+esc(p.name)+'</a>' : esc(p.name)) : 'To be announced';
+      return '<div class="sd-person'+(p.name?'':' tba')+'"><span class="sd-ph sm">'+PERSON_SVG+'</span><span><strong>'+name+'</strong>'+
+             (p.aff ? '<em>'+esc(p.aff)+'</em>' : '')+'</span></div>';
+    }).join('');
+  }
+
+  function fill(i){
+    cur = (i + topics.length) % topics.length;
+    var li = topics[cur];
+    dlg.querySelector('.sd-num').textContent = cur + 1;
+    dlg.querySelector('.sd-title').textContent = li.querySelector('.topic-open').textContent;
+    var d = dlg.querySelector('.sd-desc'); d.innerHTML = '';
+    var t = li.querySelector('template.topic-desc'); if(t) d.appendChild(t.content.cloneNode(true));
+    dlg.querySelector('.sd-keynote').innerHTML = keynoteHTML(li.getAttribute('data-keynote'));
+    dlg.querySelector('.sd-invited').innerHTML = invitedHTML(li.getAttribute('data-invited'));
+    dlg.querySelector('.sd-orgs').innerHTML = li.querySelector('ul').innerHTML;
+    dlg.querySelector('.sd-inner').scrollTop = 0;
+    setHash('#session-' + (cur + 1));
+  }
+  function open(i){ fill(i); if(!dlg.open){ dlg.showModal(); document.body.classList.add('modal-open'); } }
+
+  topics.forEach(function(li, i){
+    li.querySelector('.topic-open').addEventListener('click', function(){ open(i); });
+    li.addEventListener('click', function(e){ if(!e.target.closest('a,button')) open(i); });
+  });
+  dlg.querySelector('.sd-close').addEventListener('click', function(){ dlg.close(); });
+  dlg.querySelector('.sd-prev').addEventListener('click', function(){ fill(cur - 1); });
+  dlg.querySelector('.sd-next').addEventListener('click', function(){ fill(cur + 1); });
+  dlg.addEventListener('click', function(e){ if(e.target === dlg) dlg.close(); });   // click on backdrop
+  dlg.addEventListener('keydown', function(e){
+    if(e.key === 'ArrowRight') fill(cur + 1);
+    if(e.key === 'ArrowLeft') fill(cur - 1);
+  });
+  dlg.addEventListener('close', function(){
+    document.body.classList.remove('modal-open');
+    setHash('#sessions');
+  });
+  var m = /^#session-(\d+)$/.exec(location.hash);                                    // deep link, e.g. #session-3
+  if(m && topics[m[1]-1]) open(m[1]-1);
+})();
+</script>
 
 <!-- ============ ORGANIZERS: random order + slow continuous scroll ============ -->
 <script>
