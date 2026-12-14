@@ -480,3 +480,4 @@ body.modal-open{overflow:hidden}
 .venue img.eng-photo{object-position:center 30%}
 .footer-contact{margin:14px 0 0!important;font-size:.95rem;color:#cfcfcf}
 .footer-contact a{font-weight:600}
+.extend a{color:var(--gold);text-decoration:underline}
